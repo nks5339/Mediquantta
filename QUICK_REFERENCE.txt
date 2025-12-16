@@ -1,0 +1,110 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║         MEDIQUANTTA E-Commerce - Quick Reference Card             ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────┐
+│  GETTING STARTED (First Time Only)                               │
+└─────────────────────────────────────────────────────────────────┘
+  1. Double-click: setup.bat
+  2. Wait for setup to complete
+  3. Continue to "Daily Use" below
+
+┌─────────────────────────────────────────────────────────────────┐
+│  DAILY USE                                                        │
+└─────────────────────────────────────────────────────────────────┘
+  START:  Double-click start-app.bat
+  STOP:   Double-click stop-app.bat (or close terminal windows)
+
+  ACCESS: http://localhost:3000
+
+┌─────────────────────────────────────────────────────────────────┐
+│  SCRIPT FILES                                                     │
+└─────────────────────────────────────────────────────────────────┘
+  setup.bat        → First-time installation & database seed
+  start-app.bat    → Start both backend & frontend servers
+  stop-app.bat     → Stop all servers
+  START_HERE.md    → Full documentation (open in text editor)
+
+┌─────────────────────────────────────────────────────────────────┐
+│  MANUAL COMMANDS (Alternative Method)                            │
+└─────────────────────────────────────────────────────────────────┘
+
+  Terminal 1 (Backend):
+  ─────────────────────
+  cd D:\PAPA_COMPANY\mediquantta_ecom\backend
+  npm run dev
+
+  Terminal 2 (Frontend):
+  ──────────────────────
+  cd D:\PAPA_COMPANY\mediquantta_ecom\frontend
+  npm start
+
+┌─────────────────────────────────────────────────────────────────┐
+│  URLS                                                             │
+└─────────────────────────────────────────────────────────────────┘
+  Frontend:     http://localhost:3000
+  Backend API:  http://localhost:5000
+  Health Check: http://localhost:5000/api/health
+
+┌─────────────────────────────────────────────────────────────────┐
+│  COMMON ISSUES & FIXES                                            │
+└─────────────────────────────────────────────────────────────────┘
+
+  ⚠ MongoDB not running:
+     → Run: net start MongoDB
+
+  ⚠ Port already in use:
+     → Run: stop-app.bat
+
+  ⚠ Database empty:
+     → cd backend
+     → npm run seed
+
+  ⚠ Dependencies issues:
+     → Run: setup.bat again
+
+┌─────────────────────────────────────────────────────────────────┐
+│  TEST USER WORKFLOW                                               │
+└─────────────────────────────────────────────────────────────────┘
+  1. Go to http://localhost:3000/register
+  2. Create account (use any email/password)
+  3. Login with your credentials
+  4. Browse products (Products menu)
+  5. Add items to cart
+  6. Go to cart → Checkout
+  7. Fill shipping details
+  8. Place order
+  9. View orders in "My Orders"
+
+┌─────────────────────────────────────────────────────────────────┐
+│  PROJECT FEATURES                                                 │
+└─────────────────────────────────────────────────────────────────┘
+  ✓ User Authentication (Register/Login)
+  ✓ Product Catalog with Search & Filters
+  ✓ Shopping Cart Management
+  ✓ Order Placement & Tracking
+  ✓ User Profile Management
+  ✓ Responsive Design (Mobile-Friendly)
+  ✓ 12 Pre-loaded Medicine Products
+
+┌─────────────────────────────────────────────────────────────────┐
+│  FOLDER STRUCTURE                                                 │
+└─────────────────────────────────────────────────────────────────┘
+  mediquantta_ecom/
+  ├── backend/          → Express API (Port 5000)
+  ├── frontend/         → React App (Port 3000)
+  ├── setup.bat         → Installation script
+  ├── start-app.bat     → Start script ⭐
+  ├── stop-app.bat      → Stop script
+  └── START_HERE.md     → Full documentation
+
+┌─────────────────────────────────────────────────────────────────┐
+│  NEED HELP?                                                       │
+└─────────────────────────────────────────────────────────────────┘
+  📖 Read: START_HERE.md (comprehensive guide)
+  📧 Email: mediquantta@gmail.com
+  📱 Phone: +91 7481954674
+
+╔═══════════════════════════════════════════════════════════════════╗
+║  TIP: Keep this file open while working with the application!    ║
+╚═══════════════════════════════════════════════════════════════════╝

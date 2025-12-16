@@ -1,0 +1,46 @@
+{
+  "name": "MEDIQUANTTA Pharmaceutical Private Limited",
+  "parentEntity": "A division of Surge Pharmaceuticals (P) Ltd.",
+  "certification": "WHO GMP Certified Company",
+  "tagline": "Ensure Better Health… Insure Better Life",
+  "mission": "To provide innovative and world-class quality products to every fellow countryman.",
+  "vision": "To become an advanced technology & research-based pharmaceutical company and a prime contributor to a healthy India.",
+  "coreValues": [
+    "Quality",
+    "Reliability",
+    "Trust",
+    "Consistency",
+    "Innovation"
+  ],
+  "contact": {
+    "email": "mediquantta@gmail.com",
+    "phone": "+91 7481954674",
+    "address": {
+      "office": "Office No-209, Wing-A, 2nd Floor",
+      "building": "Crystal Square",
+      "area": "Kondhwa Budruk",
+      "city": "Pune",
+      "pincode": "411048",
+      "state": "Maharashtra",
+      "country": "India",
+      "fullAddress": "Office No-209, Wing-A, 2nd Floor, Crystal Square, Kondhwa Budruk, Pune-411048, Maharashtra, India"
+    }
+  },
+  "socialMedia": {
+    "facebook": "",
+    "twitter": "",
+    "linkedin": "",
+    "instagram": ""
+  },
+  "operatingHours": {
+    "weekdays": "9:00 AM - 6:00 PM",
+    "saturday": "9:00 AM - 2:00 PM",
+    "sunday": "Closed"
+  },
+  "about": {
+    "description": "MEDIQUANTTA Pharmaceutical Private Limited, a division of Surge Pharmaceuticals (P) Ltd., is a WHO GMP Certified pharmaceutical company dedicated to ensuring better health and insuring better life for all Indians. With our commitment to quality, reliability, and innovation, we strive to provide world-class pharmaceutical products to every fellow countryman.",
+    "established": "2020",
+    "employees": "50+",
+    "productRange": "12+ Pharmaceutical Products"
+  }
+}

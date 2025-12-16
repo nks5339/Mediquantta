@@ -1,0 +1,134 @@
+[
+  {
+    "medicine_name": "Quantaliv",
+    "specifications": "Ursodeoxycholic Acid 300 mg Tablets",
+    "description": "Quantaliv contains Ursodeoxycholic Acid which helps in treating liver diseases and dissolving gallstones.",
+    "price": 450,
+    "stock": 100,
+    "category": "Tablet",
+    "prescriptionRequired": true,
+    "manufacturer": "MEDIQUANTTA Pharmaceutical Private Limited",
+    "images": ["/images/quantaliv.jpg"]
+  },
+  {
+    "medicine_name": "ULTYCORT-6",
+    "specifications": "Deflazacort 6 mg Tablet",
+    "description": "ULTYCORT-6 is a corticosteroid used to reduce inflammation and treat various conditions.",
+    "price": 280,
+    "stock": 150,
+    "category": "Tablet",
+    "prescriptionRequired": true,
+    "manufacturer": "MEDIQUANTTA Pharmaceutical Private Limited",
+    "images": ["/images/ultycort-6.jpg"]
+  },
+  {
+    "medicine_name": "Queen XT",
+    "specifications": "Amino Acid Chelated Iron & Zinc fortified with Essential Haemopoietic factors",
+    "description": "Queen XT is a nutritional supplement enriched with iron, zinc, and essential factors for blood health.",
+    "price": 320,
+    "stock": 200,
+    "category": "Tablet",
+    "prescriptionRequired": false,
+    "manufacturer": "MEDIQUANTTA Pharmaceutical Private Limited",
+    "images": ["/images/queen-xt.jpg"]
+  },
+  {
+    "medicine_name": "EnerGest Women",
+    "specifications": "Capsules of Evening Primrose Oil, Ginkgo Extract, L-Carnitine, Green Tea Extract, Omega 3 Fatty Acid, Antioxidants, Vitamins, Minerals & Trace Elements",
+    "description": "EnerGest Women is a comprehensive women's health supplement with essential nutrients and antioxidants.",
+    "price": 550,
+    "stock": 120,
+    "category": "Capsule",
+    "prescriptionRequired": false,
+    "manufacturer": "MEDIQUANTTA Pharmaceutical Private Limited",
+    "images": ["/images/energest-women.jpg"]
+  },
+  {
+    "medicine_name": "Queen B7",
+    "specifications": "Biotin, L-Methylfolate, Methylcobalamin, Pyridoxal-5-Phosphate Tablets",
+    "description": "Queen B7 is a B-vitamin complex supplement for hair, skin, and overall health support.",
+    "price": 380,
+    "stock": 180,
+    "category": "Tablet",
+    "prescriptionRequired": false,
+    "manufacturer": "MEDIQUANTTA Pharmaceutical Private Limited",
+    "images": ["/images/queen-b7.jpg"]
+  },
+  {
+    "medicine_name": "Queen DC",
+    "specifications": "Calcium Carbonate 1250 mg, Vitamin D3 2000 IU, Methylcobalamin 1500 mcg, L-Methylfolate 1 mg, Pyridoxal-5-Phosphate 20 mg",
+    "description": "Queen DC is a comprehensive bone health supplement with calcium, vitamin D3, and B-vitamins.",
+    "price": 420,
+    "stock": 160,
+    "category": "Tablet",
+    "prescriptionRequired": false,
+    "manufacturer": "MEDIQUANTTA Pharmaceutical Private Limited",
+    "images": ["/images/queen-dc.jpg"]
+  },
+  {
+    "medicine_name": "EnerGest Tablet",
+    "specifications": "Multivitamin, Multimineral, Grape Seed Extract Tablets",
+    "description": "EnerGest is a comprehensive multivitamin and mineral supplement with grape seed extract for overall wellness.",
+    "price": 340,
+    "stock": 220,
+    "category": "Tablet",
+    "prescriptionRequired": false,
+    "manufacturer": "MEDIQUANTTA Pharmaceutical Private Limited",
+    "images": ["/images/energest-tablet.jpg"]
+  },
+  {
+    "medicine_name": "QuantaRaft",
+    "specifications": "Each 5 ml contains Sodium Alginate 250 mg, Sodium Bicarbonate 133.5 mg, Calcium Carbonate 80 mg",
+    "description": "QuantaRaft provides relief from heartburn and acid reflux by forming a protective layer in the stomach.",
+    "price": 180,
+    "stock": 250,
+    "category": "Suspension",
+    "prescriptionRequired": false,
+    "manufacturer": "MEDIQUANTTA Pharmaceutical Private Limited",
+    "images": ["/images/quantaraft.jpg"]
+  },
+  {
+    "medicine_name": "Quantacid DSR",
+    "specifications": "Pantoprazole 40 mg + Domperidone IP 30 mg Capsules",
+    "description": "Quantacid DSR is used to treat gastroesophageal reflux disease (GERD) and related stomach issues.",
+    "price": 220,
+    "stock": 190,
+    "category": "Capsule",
+    "prescriptionRequired": true,
+    "manufacturer": "MEDIQUANTTA Pharmaceutical Private Limited",
+    "images": ["/images/quantacid-dsr.jpg"]
+  },
+  {
+    "medicine_name": "ULTYGESIC - P",
+    "specifications": "Aceclofenac 100 mg + Paracetamol 650 mg",
+    "description": "ULTYGESIC-P is a pain reliever and anti-inflammatory medication for various types of pain.",
+    "price": 150,
+    "stock": 300,
+    "category": "Tablet",
+    "prescriptionRequired": true,
+    "manufacturer": "MEDIQUANTTA Pharmaceutical Private Limited",
+    "images": ["/images/ultygesic-p.jpg"]
+  },
+  {
+    "medicine_name": "ULTYGESIC - SP",
+    "specifications": "Aceclofenac 100 mg + Paracetamol 325 mg + Serratiopeptidase 15 mg Tablets",
+    "description": "ULTYGESIC-SP provides pain relief with added anti-inflammatory and anti-edema benefits.",
+    "price": 180,
+    "stock": 280,
+    "category": "Tablet",
+    "prescriptionRequired": true,
+    "manufacturer": "MEDIQUANTTA Pharmaceutical Private Limited",
+    "images": ["/images/ultygesic-sp.jpg"]
+  },
+  {
+    "medicine_name": "Cezin-M",
+    "specifications": "Montelukast 10 mg + Levocetirizine Hydrochloride IP 5 mg Tablets",
+    "description": "Cezin-M is used to treat allergic rhinitis and asthma symptoms.",
+    "price": 240,
+    "stock": 210,
+    "category": "Tablet",
+    "prescriptionRequired": true,
+    "manufacturer": "MEDIQUANTTA Pharmaceutical Private Limited",
+    "images": ["/images/cezin-m.jpg"]
+  }
+]
